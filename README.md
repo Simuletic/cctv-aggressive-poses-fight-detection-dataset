@@ -2,7 +2,7 @@
 
 The Simuletic sample contains **103 synthetic CCTV images** of aggressive poses. Each annotated person has a bounding box and 17 keypoints in YOLO pose format. Class 0 is `person`. These still images have no separate fight class or event timestamps.
 
-[Download the Kaggle sample](https://www.kaggle.com/datasets/simuletic/cctv-aggressive-poses-and-fight-detection-dataset) · [Inspect the Hugging Face release](https://huggingface.co/datasets/Simuletic/CCTV_Aggressive_Poses_Fight_Detection_Dataset) · [Compare the full fight dataset and licence options](https://simuletic.com/datasets/cctv-aggressive-pose-detection-dataset?utm_source=github&utm_medium=referral&utm_campaign=aggressive_pose_detection&utm_content=overview)
+[Simuletic sample collection on GitHub](https://github.com/Simuletic/synthetic-computer-vision-datasets) · [Download the Kaggle sample](https://www.kaggle.com/datasets/simuletic/cctv-aggressive-poses-and-fight-detection-dataset) · [Inspect the Hugging Face release](https://huggingface.co/datasets/Simuletic/CCTV_Aggressive_Poses_Fight_Detection_Dataset) · [Compare the full fight dataset and licence options](https://simuletic.com/datasets/cctv-aggressive-pose-detection-dataset?utm_source=github&utm_medium=referral&utm_campaign=aggressive_pose_detection&utm_content=overview)
 
 ## What the sample can test
 
@@ -31,8 +31,7 @@ The sample YAML points training and validation at the same folder. Separate scen
 
 ## Editions and attribution
 
-- **Kaggle** lists [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) for its sample.
-- **Hugging Face** lists [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) for its sample.
+- **Public sample** · Simuletic offers the 103-image sample under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) for non-commercial use. For commercial terms, contact [Simuletic](https://simuletic.com/contact). Earlier grants remain valid under their original terms.
 - **Full release** adds fight boxes and ordinary-contact examples under separate terms. Check the current class map with Simuletic before combining labels.
 
 Cite the release you actually used. Include Simuletic, the host’s dataset title, its version or commit, the host URL and the date accessed. This guide grants no additional rights to the external files.
